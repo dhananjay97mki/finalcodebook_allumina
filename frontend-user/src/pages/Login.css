@@ -1,0 +1,91 @@
+/* FULL PAGE BACKGROUND */
+.login-page {
+  min-height: 100vh;
+  background-image: url('/priyadarshini_side1.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: "Times New Roman", serif;
+}
+
+/* DARK OVERLAY */
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* LOGIN BOX */
+.login-box {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* TITLE */
+.login-box h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+/* FORM */
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* INPUTS */
+.login-box input {
+  padding: 14px;
+  font-size: 16px;
+  border: 1px solid #555;
+  outline: none;
+}
+
+.login-box input:focus {
+  border-color: #2563eb;
+}
+
+/* BUTTON */
+.login-box button {
+  padding: 14px;
+  font-size: 18px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #1e40af;
+}
+/* CANCEL BUTTON */
+.login-cancel-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  font-weight: bold;
+  color: #444;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-cancel-btn:hover {
+  color: #dc2626;
+  /* red on hover */
+  transform: scale(1.1);
+}

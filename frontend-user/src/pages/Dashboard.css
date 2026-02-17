@@ -1,0 +1,103 @@
+.dashboard-wrapper {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* MAP BACKGROUND */
+.dashboard-map {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+/* OVERLAY */
+.dashboard-overlay {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* GLASS CARD */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  pointer-events: auto;
+}
+
+/* PROFILE */
+.profile-card {
+  width: 250px;
+  height: fit-content;
+}
+
+/* GREETING */
+.greeting-box {
+  flex: 1;
+  height: fit-content;
+  text-align: center;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* CLICKABLE BOX */
+.clickable {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.clickable:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* ANNOUNCEMENT SUB ITEMS */
+.sub-items {
+  margin-top: 10px;
+  opacity: 0.75;
+  font-size: 14px;
+}
+
+/* REGISTERED COUNT BOX */
+.stat-box h2 {
+  font-size: 38px;
+  margin-bottom: 5px;
+}
+
+.stat-box p {
+  font-size: 16px;
+}
+
+/* LEAFLET FIX */
+.leaflet-control-zoom {
+  transform: scale(0.75);
+}
+
+.leaflet-container {
+  cursor: grab;
+}
+
+.leaflet-container:active {
+  cursor: grabbing;
+}

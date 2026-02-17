@@ -1,0 +1,36 @@
+#root {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  background-color: #f1f5f9;
+}
+
+/* CENTER CONTENT WITH ~1CM MARGIN */
+.admin-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.admin-content {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: 1cm;
+  margin-right: 1cm;
+  padding: 24px;
+}
+
+/* CARD */
+.admin-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* SECTION TITLE */
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}

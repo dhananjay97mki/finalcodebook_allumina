@@ -1,0 +1,65 @@
+.dashboard-wrapper {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* MAP */
+.dashboard-map {
+  position: absolute;
+  top: 60px;
+  /* MUST MATCH ADMIN NAVBAR HEIGHT */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+/* OVERLAY */
+.dashboard-overlay {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  padding: 40px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* GLASS CARDS */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  pointer-events: auto;
+}
+
+.stat-card h2 {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  font-size: 18px;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.leaflet-control-zoom {
+  transform: scale(0.75);
+}

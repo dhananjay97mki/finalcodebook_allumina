@@ -1,0 +1,40 @@
+.landing-wrapper {
+  min-height: 100vh;
+  position: relative;
+  /* ✅ NOT fixed */
+  overflow-x: hidden;
+}
+.join-btn {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: #ff0000;
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* Glow Pulse Animation */
+.join-btn {
+  animation: glowRed 1.5s infinite alternate;
+}
+
+@keyframes glowRed {
+  0% {
+    box-shadow: 0 0 10px #ff0000;
+  }
+
+  100% {
+    box-shadow: 0 0 25px #ff0000, 0 0 40px #ff4d4d;
+  }
+}
+
+/* Hover Effect */
+.join-btn:hover {
+  background: #cc0000;
+  transform: scale(1.08);
+}
